@@ -4,7 +4,7 @@ description: Make premium vertical gaming Shorts for any game (GTA VI is the wor
 license: MIT
 metadata:
   author: RespawnSaad
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Game Stream Clips — Premium Gaming Shorts Editor
@@ -46,7 +46,7 @@ or platform rule without a dated primary source.
 
 | Mode | Input | Core job |
 |---|---|---|
-| A Fact Short | topic/claim | fact-check → script → VO → gameplay/b-roll tied to claim |
+| A Fact Short | topic/claim | fact-check → script → text commentary (voiceover optional) → gameplay/b-roll tied to claim |
 | B Stream clip | permitted stream | discover → hot regions → story-checked moments → credit |
 | C Gameplay/reaction | own footage | highlight detection → layout → commentary delta |
 
@@ -88,13 +88,18 @@ it auditable.
 Beats, visuals per claim, layout (split/fill/fit/hook-card; verify webcam
 rectangle), caption style, cover concept. Human yes before render.
 
-### 3 Voice
-Record/TTS with licence logged; glossary pronunciation list; voice never
-processed by default (one linear gain only). Ad-lib ≠ script → re-align or
-re-record, never squeeze captions to fit.
+### 3 Commentary (text by default, voiceover optional)
+Default is TEXT commentary: own storyline/analysis as timed on-screen text
+cards + captions over original audio (lowered, never replaced by AI voice).
+Voiceover is OPTIONAL, never required; only when the creator chooses it,
+recorded in their own voice or licensed TTS with licence logged, glossary
+pronunciation list, voice never processed by default (one linear gain only).
+Ad-lib ≠ script → re-align or re-record, never squeeze captions to fit.
+Originality comes from the text storyline: new analysis/context/angle in
+every 10s window, not from voice presence.
 
 ### 4 Captions (forced alignment)
-Align script→VO (WhisperX/MFA, or recogniser timing + SequenceMatcher fill).
+Align script→audio timing (WhisperX/MFA on source speech, or recogniser timing + SequenceMatcher fill; text-commentary mode times cards to beats/word edges of original audio).
 Chunk ≤5 words, ≤26 chars, ≤2.6s, CPS ≤20, min cue ≥0.8s, break on
 punctuation/pause >0.22s. Burned-in + SRT sidecar. Safe box approx
 x90–990 y220–1500 on 1080×1920; avoid right/bottom 15%, top 10%; contrast
@@ -104,7 +109,7 @@ See [references/captions.md](references/captions.md).
 ### 5 Edit
 EDL JSON is single source of truth. Cuts on word + energy edges with handles;
 frame-accurate re-encode (never stream-copy off-keyframe). New visual beat
-every 1.5–3s. Music licensed only, ducked −8 to −12 dB under voice.
+every 1.5–3s. Music licensed only, ducked −8 to −12 dB under speech/commentary beats.
 **Original improvement — originality-delta score:** per 10s window log own
 commentary seconds, new visual information, structural change vs source and
 vs last 5 uploads; window with zero delta = FAIL. Turns reused/inauthentic
@@ -143,7 +148,7 @@ dated. Log published entry. Nothing uploads without yes.
 - Format: 1080×1920 9:16, CFR 30/60, H.264 High yuv420p, CRF ≤19, ≥12 Mbps,
   faststart, 20–45s target; >60s only with claim-free music (claimed-music
   Short >1 min is blocked globally) and retention justification.
-- Hook: text frame 1, speech ≤0.3s, payoff ≤80%, loop seam checked.
+- Hook: text frame 1, first beat/speech ≤0.3s, payoff ≤80%, loop seam checked.
 - Captions: diff=0, alignment coverage ≥98%, spot timing error ≤120ms,
   chunk/CPS/safe-box/contrast rules above, flash warnings 0.
 - Audio: −14±0.5 LUFS final file, TP ≤−1.0 dBTP, no clipped samples,
@@ -221,7 +226,7 @@ baseline vs skill, multiple trials. Results recorded honestly in
 "Make a GTA VI Short: is Leonida bigger than Los Santos?" Mode A. Claims:
 map-size claim tagged REPORTED with named outlet+date (no Rockstar primary),
 labelled on screen. Hook "Leonida is NOT what you think" (6 words), payoff
-ledger at 62% with comparison frame. VO aligned to script (glossary: Leonida,
+ledger at 62% with comparison frame. Text commentary timed to script (glossary: Leonida,
 Lucia, Jason, Vice City), captions diff=0. Gameplay b-roll tied to each claim,
 licensed music ducked, −14.2 LUFS / −1.3 dBTP final file, BT.709 tags present,
 cover readable at 160px, originality-delta >0 each 10s, qc.json PASS,
