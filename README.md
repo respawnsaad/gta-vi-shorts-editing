@@ -1,3 +1,6 @@
+> **Moved / rebranded:** This collection now lives as **RespawnSaad Skills** with 54 updated open-source skills: https://github.com/JokerHTML/respawnsaad-skills
+> This old repo is kept for history and will point to the new home. Please use, star, and contribute to the new repo.
+
 # GTA 6 Shorts Editing Skill
 
 Free Claude Code skill for editing GTA 6 (Grand Theft Auto VI) YouTube Shorts to a professional standard: fact-checked scripts, voiceover, exact subtitles, colour grade, thumbnails, and an upload checklist — built on the real workflow behind three GTA VI news Shorts.
