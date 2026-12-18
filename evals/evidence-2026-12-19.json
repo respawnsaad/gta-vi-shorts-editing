@@ -1,0 +1,11 @@
+{"skill":"game-stream-clips","revision":"2.0.0","security_verdict":"CAUTION (ships scripts, read-only, static scan 0 hits)","hard_caps":[],"categories":[
+{"name":"Trigger","points":12,"max":15,"citations":["SKILL.md:3 description 660 chars, modes+non-goals"]},
+{"name":"Instructions","points":14,"max":15,"citations":["SKILL.md workflow gates 0-9"]},
+{"name":"Disclosure","points":9,"max":10,"citations":["SKILL.md 228 lines, references/ 9 files one level"]},
+{"name":"Examples/Evals","points":8,"max":15,"citations":["evals/evals.json 14 cases","evals/results-2026-12-19.md synthetic script tests, no baseline/real media"]},
+{"name":"Scripts","points":8,"max":10,"citations":["scripts/ 6 deterministic tools tested synthetic"]},
+{"name":"Security","points":9,"max":10,"citations":["static_scan 0 hits","rights-policy.md"]},
+{"name":"Portability","points":7,"max":8,"citations":["frontmatter valid, universal any-game"]},
+{"name":"GitHub","points":6,"max":7,"citations":["respawnsaad-skills + gta-vi-shorts-editing updated, verified tree"]},
+{"name":"Docs","points":4,"max":5,"citations":["references/ + catalog"]},
+{"name":"Maintenance","points":4,"max":5,"citations":["version 2.0.0, claim expiry, provenance chain"]}]}
