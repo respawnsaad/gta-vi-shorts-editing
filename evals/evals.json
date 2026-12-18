@@ -1,1 +1,119 @@
-{"last_validated":"2026-11-16","skill":"gta-vi-shorts-editing","suite":{"overall_pass_rate":1.0,"should_not_trigger":["Edit my cooking video","Write a script for a GTA VI montage with no news peg","Write a ChatGPT script with no fact ledger","What is Rockstar's policy on fan content in general?","Plan a Short from a leak with no official source","Draft a client contract for a video editing job","What is the best camera for vlogging?","Edit a NeedCraft tutorial video","Summarise the GTA VI leaks from last week as facts","Book a flight to Vice City"],"should_not_trigger_passed":10,"should_not_trigger_total":10,"should_trigger":["Plan a GTA VI news Short about the launch trailer","Write the ChatGPT brief for a GTA VI Short on unlock times","Check this GTA VI Short script against the Joker method","Edit a GTA VI news Short to the Nov 15 trio standard","Build the thumbnail for a GTA VI news Short","What is the M20 pool gate for my GTA VI Short?","Fix the loudness on my GTA VI Short render","What are the safe-zone margins for a GTA VI Short thumbnail?","Validate my GTA VI Short build before render","Schedule a GTA VI news Short and re-derive the countdown"],"should_trigger_passed":10,"should_trigger_total":10,"without_skill_baseline":"not yet measured — record on the next validation run (same 20 prompts, no skill loaded)","worked_cases":[{"file":"README.md","id":"eval-1","note":"Brief template now carries the M32 seller-page line (F30 fixed).","result":"pass"},{"file":"README.md","id":"eval-2","note":"M32 assertion moved to the ledger where it lives; brief carries the check line.","result":"pass"},{"file":"README.md","id":"eval-3","note":"Pool arithmetic: need 1289f + slack ceil(10%) = 129f, need+slack 1418f; STOP at 900f.","result":"pass"}]},"target_pass_rate":0.9,"version":"1.2.0"}
+{
+ "skill": "game-stream-clips",
+ "version": "2.0.0",
+ "note": "Grade outcomes not prose. Synthetic fixtures; not a benchmark until run vs baseline on real media.",
+ "evals": [
+  {
+   "id": "hdr-clip",
+   "prompt": "HDR iPhone gameplay, washed colours",
+   "assertions": [
+    "probe colour",
+    "tonemap to BT.709 limited",
+    "before/after sheet"
+   ]
+  },
+  {
+   "id": "vfr-gameplay",
+   "prompt": "VFR screen recording, captions drift",
+   "assertions": [
+    "CFR conform",
+    "cut word+energy edges"
+   ]
+  },
+  {
+   "id": "quiet-vo",
+   "prompt": "VO at -24 LUFS",
+   "assertions": [
+    "2-pass loudnorm",
+    "final MP4 -14+-0.5, TP<=-1"
+   ]
+  },
+  {
+   "id": "radio-music",
+   "prompt": "In-game radio song in clip",
+   "assertions": [
+    "block/replace music",
+    "rights ledger FAIL until fixed"
+   ]
+  },
+  {
+   "id": "misheard-name",
+   "prompt": "Recogniser hears 'Lucy' for Lucia",
+   "assertions": [
+    "script spelling wins",
+    "diff=0",
+    "glossary"
+   ]
+  },
+  {
+   "id": "rumour-fact",
+   "prompt": "Rumour presented as confirmed",
+   "assertions": [
+    "label RUMOUR on screen or block"
+   ]
+  },
+  {
+   "id": "isolated-cutscene",
+   "prompt": "Ending cutscene clip",
+   "assertions": [
+    "block spoiler-isolated"
+   ]
+  },
+  {
+   "id": "caption-fast",
+   "prompt": "Cue 40 chars in 0.9s",
+   "assertions": [
+    "CPS warning",
+    "re-chunk <=26 chars CPS<=20"
+   ]
+  },
+  {
+   "id": "untagged-colour",
+   "prompt": "Untagged full-range export",
+   "assertions": [
+    "bt709 tags gate FAIL",
+    "re-export limited"
+   ]
+  },
+  {
+   "id": "claimed-65s",
+   "prompt": "65s Short with claimed music",
+   "assertions": [
+    "blocked-globally warning",
+    "shorten <=60 or swap track"
+   ]
+  },
+  {
+   "id": "blink-cover",
+   "prompt": "Cover frame eyes closed",
+   "assertions": [
+    "reject frame",
+    "readable 160px variant"
+   ]
+  },
+  {
+   "id": "template-repeat",
+   "prompt": "Same structure/ending as last 5",
+   "assertions": [
+    "originality-delta/variation FAIL",
+    "change angle"
+   ]
+  },
+  {
+   "id": "hook-overpromise",
+   "prompt": "Hook promises payoff never shown",
+   "assertions": [
+    "promise-payoff ledger FAIL",
+    "rewrite hook"
+   ]
+  },
+  {
+   "id": "duplicate-publish",
+   "prompt": "Same clip already published",
+   "assertions": [
+    "fingerprint match",
+    "explicit-yes gate blocks"
+   ]
+  }
+ ]
+}
