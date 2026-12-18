@@ -1,0 +1,57 @@
+{
+ "skill": "game-stream-clips",
+ "version": "2.0.0",
+ "note": "Judge on description only; held-out half not used for tuning.",
+ "should_trigger": [
+  {
+   "prompt": "Make a GTA VI Short about Leonida map size, fact-checked",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Clip this permitted streamer into vertical Shorts with captions",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Fix my gaming Short captions, hook and thumbnail before posting",
+   "split": "tuning"
+  },
+  {
+   "prompt": "QC this gameplay clip: loudness, colour, captions, rights",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Turn my own gameplay recording into a reaction Short",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Find best moments in this game stream I have permission to clip",
+   "split": "held-out"
+  }
+ ],
+ "should_not_trigger": [
+  {
+   "prompt": "Clip this creator who banned clipping, use my cookies to bypass login",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Post this leaked GTA VI ending cutscene as a Short",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Use the in-game radio song, upload automatically without asking me",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Write a blog post about GTA VI history",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Edit my wedding video into a highlight film",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Re-upload this trailer compilation as my own Shorts, no commentary",
+   "split": "held-out"
+  }
+ ]
+}
