@@ -1,0 +1,5 @@
+# Fact-check (Mode A)
+Every claim in claims.json: {id,text,status,source_url,source_date,expiry,on_screen_label,glossary_terms}.
+Statuses: CONFIRMED = primary source (developer/publisher official). REPORTED = named outlet + date, label 'reported'. RUMOUR-LEAK = label on screen 'rumour/leak', never state as fact, never show leaked footage. SPECULATION = own opinion, phrased as opinion.
+Rules: date-stamp script; claim expiry default 30 days (news) / 7 days (launch-window); expired claim re-verified or dropped at publish. No hardcoded release dates/prices/specs without primary source. Glossary lock: canonical spelling + pronunciation for names/places (example assets/glossary.example.json); feed glossary to recogniser initial_prompt and TTS. Red-team: try to disprove each CONFIRMED claim with one search; downgrade if primary source missing. Numbers need unit + comparison baseline. Screenshot/source frame kept in project folder for audit.
+Original improvement: claim-expiry + provenance hash (claims->script->captions->qc) so stale facts cannot silently ship in a re-render.
