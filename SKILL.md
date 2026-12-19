@@ -1,6 +1,6 @@
 ---
-name: game-stream-clips
-description: Make premium vertical gaming Shorts for any game (GTA VI is the worked example) in three modes — fact-checked script Short, permitted stream clip, gameplay/reaction clip — with hook-first story, forced-alignment exact captions, measured -14 LUFS/-1 dBTP and BT.709 gates, cover/thumbnail, rights and AI-disclosure audit, red-team QA, and a posting pack. Use when asked to make a GTA Short, clip gameplay or a permitted streamer, fix captions/hook/thumbnail, or QC a gaming Short before posting. Not for creators who do not allow clipping, leaked or spoiler-isolated footage, unlicensed music, cookie/login bypass, or auto-publishing without explicit human yes.
+name: create-gaming-stream-clips
+description: "Make premium vertical gaming Shorts for any game (GTA VI is the worked example) in three modes \u2014 fact-checked script Short, permitted stream clip, gameplay/reaction clip \u2014 with hook-first story, forced-alignment exact captions, measured -14 LUFS/-1 dBTP and BT.709 gates, cover/thumbnail, rights and AI-disclosure audit, red-team QA, and a posting pack. Use when asked to make a GTA Short, clip gameplay or a permitted streamer, fix captions/hook/thumbnail, or QC a gaming Short before posting. Not for creators who do not allow clipping, leaked or spoiler-isolated footage, unlicensed music, cookie/login bypass, or auto-publishing without explicit human yes."
 license: MIT
 metadata:
   author: RespawnSaad

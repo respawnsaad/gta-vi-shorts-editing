@@ -1,5 +1,5 @@
 {
- "skill": "game-stream-clips",
+ "skill": "create-gaming-stream-clips",
  "version": "2.0.0",
  "note": "Grade outcomes not prose. Synthetic fixtures; not a benchmark until run vs baseline on real media.",
  "evals": [

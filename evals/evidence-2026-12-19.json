@@ -1,4 +1,4 @@
-{"skill":"game-stream-clips","revision":"2.0.0","security_verdict":"CAUTION (ships scripts, read-only, static scan 0 hits)","hard_caps":[],"categories":[
+{"skill":"create-gaming-stream-clips","revision":"2.0.0","security_verdict":"CAUTION (ships scripts, read-only, static scan 0 hits)","hard_caps":[],"categories":[
 {"name":"Trigger","points":12,"max":15,"citations":["SKILL.md:3 description 660 chars, modes+non-goals"]},
 {"name":"Instructions","points":14,"max":15,"citations":["SKILL.md workflow gates 0-9"]},
 {"name":"Disclosure","points":9,"max":10,"citations":["SKILL.md 228 lines, references/ 9 files one level"]},
