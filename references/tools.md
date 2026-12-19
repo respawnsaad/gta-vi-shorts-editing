@@ -25,7 +25,7 @@ VM reality: Ubuntu 24.04, 4 CPUs, about 8 GB RAM, CPU-only (no GPU), 65 GB free 
 | faster-whisper | 1.2.1 (av 13.1.0) | venv `$HOME/workspace/.venvs/fw` | STT plus word timestamps |
 | Whisper models | tiny, tiny.en, base, base.en, small, small.en | `$HOME/.cache/huggingface` (1.4 GB) | tiny is fast; small is more accurate |
 | PIL / numpy / scipy / opencv / pydub / soundfile | pillow 10.2.0, numpy 2.5.4, scipy 1.11.4, opencv 5.0.0, pydub 0.25.1 | system python | Graphics plus audio basics |
-| Fonts | Inter, Anton, Manrope, SpaceGrotesk, IBM Plex Mono, Instrument Serif plus 1900 system fonts | `$HOME/.fonts/needcraft/`, `/usr/share/fonts/` | Captions and cards (Inter is the pipeline standard) |
+| Fonts | Inter, Anton, Manrope, SpaceGrotesk, IBM Plex Mono, Instrument Serif plus 1900 system fonts | `$HOME/.fonts/`, `/usr/share/fonts/` | Captions and cards (Inter is the pipeline standard) |
 | moviepy | 2.2.1 | venv `$HOME/workspace/.venvs/proedit` (1.4 GB), Python 3.12.3 | Timeline compositing in Python |
 | scenedetect-headless | 0.7.3 | proedit venv | Cut and scene detection |
 | librosa | 1.0.1 | proedit venv | Audio analysis: tempo, BPM, beat tracking, onsets |
